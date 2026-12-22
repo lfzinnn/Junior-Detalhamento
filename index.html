@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Júnior Detalhamento | Polimento e vitrificação em Montes Claros</title>
+<meta name="description" content="Estética automotiva no Alice Maia, Montes Claros: polimento e vitrificação de pintura. Peça seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@115,600;115,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1019;--s:#121b28;--l:#26344a;--t:#eef3fa;--m:#a7b4c8;--a:#f2b33d;--h:"Saira","Arial Black",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--t);font:1rem/1.6 system-ui,sans-serif;overflow-x:hidden}
+img,iframe{display:block;max-width:100%;border:0}
+a{color:inherit}
+h1,h2,h3{font-family:var(--h);font-stretch:115%;line-height:1.1}
+h1{font-size:clamp(2.1rem,8.5vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.6rem,5vw,2.5rem);margin-bottom:1.2rem}
+h3{font-size:1.1rem;margin-bottom:.4rem}
+.w{width:min(1100px,100% - 2rem);margin:auto}
+section{padding:4rem 0;border-top:1px solid var(--l)}
+p,.m{color:var(--m)}
+svg{width:32px;height:32px;fill:none;stroke:var(--a);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+header{position:fixed;inset:0 0 auto;z-index:9;background:#0a1019ee;border-bottom:1px solid var(--l);padding-top:env(safe-area-inset-top)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:66px}
+.logo{font:800 1.05rem/1.1 var(--h);text-decoration:none}
+nav{display:none;gap:1.4rem}nav a{text-decoration:none}
+.btn{display:inline-block;position:relative;overflow:hidden;background:var(--a);color:#141003;font-weight:700;text-decoration:none;padding:.8rem 1.3rem;border-radius:4px 16px;min-height:48px;white-space:nowrap}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:35%;background:#fff9;transform:skewX(-22deg);transition:left .5s}
+.btn:hover::after,.btn:focus-visible::after{left:130%}
+:focus-visible{outline:3px solid #7cc4ff;outline-offset:3px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:7rem 0 3rem;border:0;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#0a101955,#0a1019e6 62%,var(--bg))}
+.hero::after{content:"";position:absolute;z-index:1;top:-20%;bottom:-20%;width:18%;left:-40%;background:linear-gradient(90deg,#0000,#ffffff2e,#0000);transform:rotate(18deg);animation:sweep 2.4s .5s ease-in-out}
+@keyframes sweep{to{left:140%}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.hero .w{position:relative;z-index:2;animation:up .8s}
+.hero p{color:var(--t);max-width:34rem;margin:1rem 0 1.4rem}
+.il{position:absolute;right:.5rem;bottom:.5rem;z-index:2;font-size:.75rem;background:#000b;padding:.15rem .5rem;color:#fff}
+.g{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:linear-gradient(150deg,#1b283a,var(--s) 45%);border:1px solid var(--l);border-radius:4px 22px;padding:1.4rem;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--a)}
+.tag,.c{display:inline-block;font-size:.8rem;border:1px dashed var(--a);color:var(--a);padding:0 .45rem;border-radius:4px}
+.tag{margin-top:.8rem}
+.ba{position:relative;aspect-ratio:4/3;max-width:800px;border-radius:4px 22px;overflow:hidden;background:var(--s);--p:50%}
+.ba div{position:absolute;inset:0;display:grid;place-items:center;background:#1b283a center/cover;text-align:center;font-weight:700}
+.ba .antes{background-color:#2b2f36;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba div span{position:absolute;top:.8rem;background:#000b;padding:.2rem .7rem}
+.ba .antes span{left:.8rem}.ba .depois span{right:.8rem}
+.ba i{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:var(--a)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba:focus-within{outline:3px solid #7cc4ff}
+figure{position:relative;aspect-ratio:4/3;background:var(--s);border:1px dashed var(--l);display:grid;place-items:center;overflow:hidden;border-radius:4px 22px;text-align:center}
+figure img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+ol{list-style:none;counter-reset:n}
+ol li{counter-increment:n;border-top:3px solid var(--a);padding-top:1rem}
+ol li::before{content:counter(n);font:800 2.4rem var(--h);color:var(--a)}
+details{border-bottom:1px solid var(--l);padding:1rem 0}
+summary{cursor:pointer;font-weight:700;min-height:32px}
+iframe{width:100%;height:340px;border-radius:4px 22px}
+footer{border-top:1px solid var(--l);padding:2rem 0 calc(6rem + env(safe-area-inset-bottom));font-size:.85rem;color:var(--m)}
+.zap{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:10;width:58px;height:58px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 6px 20px #0008}
+.zap svg{stroke:#fff}
+.js .r{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.js .r.on{opacity:1;transform:none}
+@media(min-width:800px){nav{display:flex}.hero{min-height:680px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.hero::after{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#topo">Júnior<br>Detalhamento</a>
+<nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#resultado">Antes e depois</a><a href="#duvidas">Dúvidas</a><a href="#local">Localização</a></nav>
+<a class="btn wa" href="https://wa.me/5538991179916">Pedir orçamento</a>
+</div></header>
+
+<main id="topo">
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1702863080525-94875b63d1e1?auto=format&fit=crop&w=1400&q=70" alt="Profissional polindo a pintura de um veículo" fetchpriority="high">
+<div class="w">
+<h1>Brilho de volta à pintura do seu carro</h1>
+<p>Polimento e vitrificação automotiva no bairro Alice Maia, em Montes Claros. Conte como está o seu carro e peça um orçamento.</p>
+<a class="btn wa" href="https://wa.me/5538991179916">Chamar no WhatsApp</a>
+<p>★★★★★ 5,0 em 31 avaliações no Google (dezembro de 2026)</p>
+</div>
+<span class="il">Imagem ilustrativa</span>
+</section>
+
+<section id="servicos"><div class="w">
+<h2>Serviços</h2>
+<div class="g" id="cards"></div>
+</div></section>
+
+<section id="resultado"><div class="w r">
+<h2>Antes e depois</h2>
+<div class="ba" id="ba">
+<div class="depois"><span>Depois</span>Foto real do depois<br>[CONFIRMAR]</div>
+<div class="antes"><span>Antes</span>Foto real do antes<br>[CONFIRMAR]</div>
+<i></i>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+</div>
+<p>Arraste para comparar.</p>
+</div></section>
+
+<section><div class="w r">
+<h2>Galeria</h2>
+<div class="g">
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1702863080525-94875b63d1e1?auto=format&fit=crop&w=600&q=65" alt="Polimento com máquina"><span class="il">Imagem ilustrativa</span></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=600&q=65" alt="Lavagem de carro com esponja"><span class="il">Imagem ilustrativa</span></figure>
+<figure><span class="c">[CONFIRMAR] foto real da loja</span></figure>
+</div>
+</div></section>
+
+<section><div class="w r">
+<h2>Como funciona</h2>
+<ol class="g">
+<li><h3>Você chama</h3><p>Envie o modelo do carro e fotos da pintura pelo WhatsApp.</p></li>
+<li><h3>Combinamos</h3><p>Alinhamos serviço, valor, prazo e horário antes de começar.</p></li>
+<li><h3>Você entrega o carro</h3><p>Leve até a R. Augusta Valê, 366, e retire no prazo combinado.</p></li>
+</ol>
+</div></section>
+
+<section><div class="w r">
+<h2>Por que escolher a Júnior Detalhamento</h2>
+<div class="g">
+<div class="card"><h3>Nota 5,0 no Google</h3><p>Média de 31 avaliações de clientes.</p></div>
+<div class="card"><h3>Foco em pintura</h3><p>Vitrificação e polimento estão no nome do negócio.</p></div>
+<div class="card"><h3>Orçamento direto</h3><p>Tire dúvidas e combine tudo pelo WhatsApp.</p></div>
+<div class="card"><h3>Seu diferencial</h3><span class="c">[CONFIRMAR] garantia, leva e traz ou produtos usados</span></div>
+</div>
+</div></section>
+
+<section id="duvidas"><div class="w r">
+<h2>Perguntas frequentes</h2>
+<details><summary>Quanto custa?</summary><p>Depende do carro, do estado da pintura e do serviço. Envie fotos pelo WhatsApp para receber o orçamento.</p></details>
+<details><summary>Qual a diferença entre polimento e vitrificação?</summary><p>O polimento corrige marcas superficiais e recupera o brilho. A vitrificação aplica uma camada protetora sobre a pintura já preparada.</p></details>
+<details><summary>Quanto tempo o carro fica na loja?</summary><p><span class="c">[CONFIRMAR] prazo de cada serviço</span></p></details>
+<details><summary>A vitrificação tem garantia?</summary><p><span class="c">[CONFIRMAR] garantia e manutenção</span></p></details>
+<details><summary>Quais as formas de pagamento?</summary><p><span class="c">[CONFIRMAR]</span></p></details>
+</div></section>
+
+<section id="local"><div class="w r">
+<h2>Onde estamos</h2>
+<div class="g">
+<div>
+<p>R. Augusta Valê, 366, Alice Maia<br>Montes Claros, MG, 39400-229</p>
+<p><a href="tel:+5538991179916">(38) 99117-9916</a></p>
+<p>Quarta-feira: abre às 08:00.<br><span class="c">[CONFIRMAR] horário de cada dia</span></p><br>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=J%C3%BAnior+Detalhamento+R.+Augusta+Val%C3%AA+366+Montes+Claros">Abrir rota no Maps</a>
+</div>
+<iframe loading="lazy" title="Mapa da Júnior Detalhamento" src="https://www.google.com/maps?q=R.+Augusta+Val%C3%AA,+366,+Montes+Claros+-+MG,+39400-229&output=embed"></iframe>
+</div>
+</div></section>
+
+<section><div class="w r">
+<h2>Seu carro pede cuidado? Mande uma foto</h2>
+<a class="btn wa" href="https://wa.me/5538991179916">Pedir orçamento no WhatsApp</a>
+</div></section>
+</main>
+
+<footer><div class="w">Júnior Detalhamento (vitrificação de pintura) polimento automotivo<br>R. Augusta Valê, 366, Montes Claros, MG<br>Fotos ilustrativas: Zac Nielson e Nik, via <a href="https://unsplash.com/license">Unsplash</a>.</div></footer>
+
+<a class="zap wa" href="https://wa.me/5538991179916" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-1-.4-1.900-1.300-2.300-2.300l.8-1-1-2z"/></svg></a>
+
+<script>
+/* ===== DADOS DA EMPRESA: edite aqui ===== */
+const DADOS={
+ whatsapp:"5538991179916",
+ mensagem:"Olá! Vi o site e quero um orçamento para o meu carro.",
+ fotoAntes:"", fotoDepois:"", // ex.: "antes.jpg" (mesmo carro e mesmo ângulo)
+ servicos:[ // confirmado:true remove o selo
+  {nome:"Lavagem detalhada",texto:"Limpeza cuidadosa de carroceria, rodas e cantos.",confirmado:false,icone:"M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"},
+  {nome:"Polimento",texto:"Redução de marcas superficiais e mais brilho.",confirmado:false,icone:"M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"},
+  {nome:"Vitrificação",texto:"Camada de proteção para a pintura.",confirmado:false,icone:"M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"},
+  {nome:"Higienização interna",texto:"Cuidado com bancos, carpetes e painel.",confirmado:false,icone:"M7 3v11h9l2 7M7 14l-2 7M7 10h7"}
+ ]
+};
+/* ======================================== */
+document.querySelectorAll(".wa").forEach(a=>{a.href="https://wa.me/"+DADOS.whatsapp+"?text="+encodeURIComponent(DADOS.mensagem);a.target="_blank";a.rel="noopener"});
+document.getElementById("cards").innerHTML=DADOS.servicos.map(s=>`<article class="card r"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s.icone}"/></svg><h3>${s.nome}</h3><p>${s.texto}</p>${s.confirmado?"":'<span class="tag">A confirmar</span>'}</article>`).join("");
+const ba=document.getElementById("ba");
+ba.querySelector("input").addEventListener("input",e=>ba.style.setProperty("--p",e.target.value+"%"));
+for(const [c,f] of [["antes",DADOS.fotoAntes],["depois",DADOS.fotoDepois]]){
+ if(!f)continue;
+ const d=ba.querySelector("."+c);
+ d.style.backgroundImage=`url("${f}")`;
+ d.innerHTML=`<span>${c==="antes"?"Antes":"Depois"}</span>`;
+}
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ document.documentElement.classList.add("js");
+ const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");o.unobserve(e.target)}}),{threshold:.08});
+ document.querySelectorAll(".r").forEach(el=>o.observe(el));
+}
+</script>
+</body>
+</html>
